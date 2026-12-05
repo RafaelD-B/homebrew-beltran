@@ -1,6 +1,6 @@
 cask "beltran" do
-  version "0.25.0"
-  sha256 "90bdc4852975604f9df8e79e56bdb21b7ffdda0986ca14b87f41dda310dc151d"
+  version "0.30.0"
+  sha256 "250ee55620a4c0302027ff31e4a49844a2d7a9b10cdf30aece3dfe9b4d603b78"
 
   url "https://github.com/RafaelD-B/belt.ran-dist/releases/download/v#{version}/belt.ran_#{version}_aarch64.dmg"
   name "belt.ran"
